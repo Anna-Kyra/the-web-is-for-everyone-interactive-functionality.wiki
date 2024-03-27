@@ -15,3 +15,8 @@
 > Fieldset
 <img width="1680" alt="Scherm­afbeelding 2024-03-27 om 10 01 01" src="https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/assets/144000242/cfe3aee9-f308-4a46-a73a-ff0cc55778a3">
 <img width="1680" alt="Scherm­afbeelding 2024-03-27 om 10 01 10" src="https://github.com/Anna-Kyra/the-startup-responsive-interactieve-website/assets/144000242/28428cd6-2f40-4b3e-801b-758ee379a2db">
+
+## Conclusie
+Met deze can I use onderzoekje heb ik alleen gekeken naar de HTML elementen die in mijn project zitten. In mijn project heb ik geprobeerd om in de zin van progressive enhancement eerst met HTML te beginnen vandaar dat ik alleen naar de HTML heb gekeken met dit onderzoek. Heb veel elementen gebruikt die goed op zowat alle browsers ondersteund worden. De meeste browsers waar deze elementen niet werken zijn de meest oudste en word ongeveer 0% gebruikt.
+
+Datalist had de meeste uitschieters en word soms niet ondersteund door browsers.
