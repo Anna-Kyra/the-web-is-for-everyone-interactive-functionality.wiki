@@ -1,6 +1,9 @@
-### Hoe heb je progressive enhancement aangepakt?
+## Hoe heb je progressive enhancement aangepakt?
 In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML te beginnen. Ook kregen we een opdracht om goed naar de can I use site te kijken of de elementen die je gebruikt (zie 1.1.3 can I use (sprint 09)).
 
+### Schetsen ui states
+
+### CSS challenge kleuren
 Was bij de CSS challenge 10 geweest dat ging over kleuren. Hierbij liet Sanne zien dat de verbeterde kleuren met display-p3 het niet op de meeste browsers doen zoals firefox en ook niet op de meeste verouderde apparaten. Dus hoe je een fallback met rgb kan doen.
 
 #### Heb nu daardoor ook meerdere websites gedownload.
