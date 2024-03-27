@@ -1,5 +1,5 @@
 ## Hoe heb je progressive enhancement aangepakt?
-In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML te beginnen. Ook kregen we een opdracht om goed naar de can I use site te kijken of de elementen die je gebruikt (zie 1.1.3 can I use (sprint 09)).
+In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML te beginnen. Ook kregen we een opdracht om goed naar de can I use site te kijken of de elementen die je gebruikt.
 
 ### Schetsen ui states
 
