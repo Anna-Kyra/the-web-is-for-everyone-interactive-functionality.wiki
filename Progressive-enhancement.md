@@ -6,8 +6,8 @@ In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML 
 ### CSS challenge kleuren
 Was bij de CSS challenge 10 geweest dat ging over kleuren. Hierbij liet Sanne zien dat de verbeterde kleuren met display-p3 het niet op de meeste browsers doen zoals firefox en ook niet op de meeste verouderde apparaten. Dus hoe je een fallback met rgb kan doen.
 
-@support = voor browsers
-@media = voor beeldscherm
+* @support = voor browsers
+* @media = voor beeldscherm
 
 #### Heb nu daardoor ook meerdere websites gedownload.
 
