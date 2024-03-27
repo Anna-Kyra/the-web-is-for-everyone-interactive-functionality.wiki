@@ -1,5 +1,5 @@
 ## Hoe heb je progressive enhancement aangepakt?
-In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML te beginnen. Ook kregen we een opdracht om goed naar de [can I use](https://github.com/Anna-Kyra/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-use) site te kijken of de elementen die je gebruikt.
+In de leertaak heb ik de progressive enhancement aangepakt om eerst met de HTML te beginnen. Ook kregen we een opdracht om goed naar de [can I use](https://github.com/Anna-Kyra/the-web-is-for-everyone-interactive-functionality/wiki/Can-I-use) site te kijken of de elementen die je gebruikt. Had alleen nog html met forms data, dus veel browsers kennen dat.
 
 ### Schetsen ui states
 
